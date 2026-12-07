@@ -1,0 +1,1 @@
+using UnrealBuildTool; public class FeiXuePSOTool : ModuleRules { public FeiXuePSOTool(ReadOnlyTargetRules Target) : base(Target) { PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs; PrivateDependencyModuleNames.AddRange(new string[] {"Core","CoreUObject","Engine","RHI","RenderCore"}); } }

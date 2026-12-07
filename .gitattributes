@@ -1,0 +1,5 @@
+* text=auto
+runtime/** -text -whitespace
+installer/*.cmd -text whitespace=cr-at-eol
+installer/*.ps1 -text whitespace=cr-at-eol
+tools/retoc/multipart.patch -text -whitespace
